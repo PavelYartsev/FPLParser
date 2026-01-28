@@ -1,0 +1,21 @@
+code
+draw
+form
+id
+4                    loss
+5                    name
+6                  played
+7                  points
+8                position
+9              short_name
+10               strength
+11          team_division
+12            unavailable
+13                    win
+14  strength_overall_home
+15  strength_overall_away
+16   strength_attack_home
+17   strength_attack_away
+18  strength_defence_home
+19  strength_defence_away
+20               pulse_id
