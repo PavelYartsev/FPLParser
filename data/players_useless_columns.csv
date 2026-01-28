@@ -47,4 +47,9 @@ points_per_game_rank
 points_per_game_rank_type
 selected_rank
 selected_rank_type
-
+can_transact
+can_select
+chance_of_playing_next_round
+id
+squad_number
+team_code
